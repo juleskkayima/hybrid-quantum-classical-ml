@@ -1,0 +1,29 @@
+{
+  "experiment": "Iris three-class classification",
+  "dataset": "scikit-learn Iris",
+  "test_size": 0.3,
+  "random_state": 42,
+  "vqc_architecture": {
+    "qubits": 4,
+    "variational_layers": 2,
+    "embedding_rotations": 4,
+    "trainable_rotation_parameters": 24,
+    "entangling_gates_estimate": 8,
+    "gate_count_estimate": 36
+  },
+  "vqc": {
+    "accuracy": 0.5777777777777777,
+    "macro_precision": 0.7821969696969697,
+    "macro_recall": 0.5777777777777778,
+    "macro_f1": 0.533423189242964,
+    "training_time_seconds": 163.03775190003216
+  },
+  "mlp": {
+    "accuracy": 0.9111111111111111,
+    "macro_precision": 0.9155354449472096,
+    "macro_recall": 0.9111111111111111,
+    "macro_f1": 0.9107142857142857,
+    "training_time_seconds": 0.1370237999362871
+  },
+  "interpretation": "Simulation on a classical computer; this experiment does not establish quantum advantage. Compare results only under the stated split and settings."
+}
